@@ -1,5 +1,5 @@
 context:
-  version: "5.0.4"
+  version: "5.0.5"
 
 package:
   name: liquibase
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/liquibase/liquibase/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 9823dbe9258ac1ab6e3dba5c24a219cca0f164f580ea4a26aedc513861bf5fa4
+    sha256: 7c18a7daad3b47400d160752a5737a1ce372b2c7ee5aa4b1df15e736eba40996
     patches:
       - windows-find.patch
 
